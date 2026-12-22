@@ -1,0 +1,15 @@
+export enum JobStatus {
+  ACTIVE = "ACTIVE",
+  PAUSED = "PAUSED",
+  STOPPED = "STOPPED",
+  DISABLED = "DISABLED",
+}
+
+export enum ExecutionStatus {
+  QUEUED = "QUEUED",
+  RUNNING = "RUNNING",
+  COMPLETED = "COMPLETED",
+  FAILED = "FAILED",
+  SKIPPED = "SKIPPED",
+  CANCELLED = "CANCELLED",
+}

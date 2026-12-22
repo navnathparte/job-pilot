@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Environment
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Runtime storage
+storage/uploads/
+storage/processing/
+storage/temp/
+storage/archives/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Coverage
+coverage/
